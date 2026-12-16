@@ -1,3 +1,1 @@
 # Collaboration
-
-Test: today date
